@@ -1,0 +1,192 @@
+canonical_identifier: bkk:krp/KR6r0144/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0144/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 十門辯惑論
+  identifiers:
+    krp: KR6r0144
+    cbeta: T52n2111
+    cbeta_old_id: T52n2111
+    authorityid: CA0003064
+    json_key: T2111
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2111.xml
+    old_id: T52n2111
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0144_000-T.yaml, hash: 'sha256:e016845754d086020fe88caed457d17ac732e928178495f556663565c04c6a96'}
+  - {seq: 1, filename: KR6r0144_001-T.yaml, hash: 'sha256:47dc19e0c95111f1381aa8aacd85b8526d24edd03555f18ffdcb305121aa14c2'}
+  - {seq: 2, filename: KR6r0144_002-T.yaml, hash: 'sha256:a85adbf3e294109b2e3d030e6294484d14de6dede0dd14f2ff288edd720d3229'}
+  - {seq: 3, filename: KR6r0144_003-T.yaml, hash: 'sha256:256eabe9632afec3a5c4581898e6d8c6cfbdca68262c913b591f7084ddfc836e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0144_000-T.markers.yaml, hash: 'sha256:ad2919737b0d40f405726e797d4c90a8b6eb02da2dff82f39d407c1e5e0a1ebe'}
+  - {seq: 1, role: markers, filename: assets/KR6r0144_001-T.markers.yaml, hash: 'sha256:f7d51fe5005313477fae3f068fde503bf0931fbf9f50331a3dd1d19600ede6df'}
+  - {seq: 2, role: markers, filename: assets/KR6r0144_002-T.markers.yaml, hash: 'sha256:227eb63330768ea6f1907084f64363e889cf76cd6299e0961b74cb83b09ba774'}
+  - {seq: 3, role: markers, filename: assets/KR6r0144_003-T.markers.yaml, hash: 'sha256:a045be90bcdbef17dcb940e713c708508dfe9a3cf347f5cf8c502d287cce375e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4213
+  label: 十門辯惑論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 答大子文學權無二釋典稽疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-2
+    span:
+    - body
+    - 22
+    - 22
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-3
+    span:
+    - body
+    - 203
+    - 203
+  label: 1 通力上感門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-4
+    span:
+    - body
+    - 669
+    - 669
+  label: 2 應形俯化門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-5
+    span:
+    - body
+    - 1356
+    - 1356
+  label: 3 淨穢土別門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-6
+    span:
+    - body
+    - 2224
+    - 2224
+  label: 4 迷悟見殊門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-7
+    span:
+    - body
+    - 3141
+    - 3141
+  label: 5 顯實得記門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3894
+  label: 十門辯惑論卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 6 反經贊道門(中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-mulu-2
+    span:
+    - body
+    - 1010
+    - 1010
+  label: 7 觀業救捨門(中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-mulu-3
+    span:
+    - body
+    - 2738
+    - 2738
+  label: 8 隨教抑揚門(中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4009
+  label: 十門辯惑論卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 9 化佛隱顯門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-mulu-2
+    span:
+    - body
+    - 2117
+    - 2117
+  label: 10 聖王興替門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-mulu-3
+    span:
+    - body
+    - 3813
+    - 3813
+  label: 權文學答書
+  type: mulu
+  level: 1
+hash: sha256:8afa9441f4a2783c26b62b78a66e1cb5cfed66140b839e97e03cd2e041d1febe

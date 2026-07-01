@@ -1,0 +1,211 @@
+canonical_identifier: bkk:krp/KR6r0144/v1
+canonical_location: https://kanripo.org/bkk/KR6r0144/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十門辯惑論
+  identifiers:
+    alt_id:
+    - T52n2111
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2111.xml
+    old_id: T52n2111
+  edition:
+    short: bkk
+editions:
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 宮
+  label: 宮
+  source_xml_id: wit3
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0144_000.yaml, hash: 'sha256:e016845754d086020fe88caed457d17ac732e928178495f556663565c04c6a96'}
+  - {seq: 1, filename: KR6r0144_001.yaml, hash: 'sha256:931680ca5687ddfb59ac430db9d5d8f28b2e3ecd428698d338fc1555c79a056c'}
+  - {seq: 2, filename: KR6r0144_002.yaml, hash: 'sha256:012a6463b65c8963645004ccb22ba8b12219469c2724b0ccfd3a876d03fea19f'}
+  - {seq: 3, filename: KR6r0144_003.yaml, hash: 'sha256:6933373409e53aa27c5046fc79c4b2bcba931ef9aa3826ec7f7ee852acbb0433'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0144_001.markers.yaml, hash: 'sha256:d621ce2f66c7200af1c6b66804bad388c77e9d9e79b63bc32d40179ac2a94323'}
+  - {seq: 2, role: markers, filename: assets/KR6r0144_002.markers.yaml, hash: 'sha256:b46c5848b32cf5cf1843e3a42e4b02678b6eda77e8d6dd827624cf464d20b797'}
+  - {seq: 3, role: markers, filename: assets/KR6r0144_003.markers.yaml, hash: 'sha256:5a48d3fbec88993c26a75469700602470a8b42853aebb811fe17dc3659b64eac'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4213
+  label: 十門辯惑論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 答大子文學權無二釋典稽疑
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-2
+    span:
+    - body
+    - 22
+    - 22
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-3
+    span:
+    - body
+    - 203
+    - 203
+  label: 1 通力上感門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-4
+    span:
+    - body
+    - 669
+    - 669
+  label: 2 應形俯化門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-5
+    span:
+    - body
+    - 1356
+    - 1356
+  label: 3 淨穢土別門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-6
+    span:
+    - body
+    - 2224
+    - 2224
+  label: 4 迷悟見殊門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0144_T_001-mulu-7
+    span:
+    - body
+    - 3141
+    - 3141
+  label: 5 顯實得記門(上)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 3894
+  label: 十門辯惑論卷中
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 6 反經贊道門(中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-mulu-2
+    span:
+    - body
+    - 1010
+    - 1010
+  label: 7 觀業救捨門(中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0144_T_002-mulu-3
+    span:
+    - body
+    - 2738
+    - 2738
+  label: 8 隨教抑揚門(中)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4009
+  label: 十門辯惑論卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 9 化佛隱顯門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-mulu-2
+    span:
+    - body
+    - 2117
+    - 2117
+  label: 10 聖王興替門(下)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0144_T_003-mulu-3
+    span:
+    - body
+    - 3813
+    - 3813
+  label: 權文學答書
+  type: mulu
+  level: 1
+hash: sha256:9d396bbbe3ed7fc9b1b1e3499419a35b82ec20ba541e718fb896dfdd3714b85d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
