@@ -37,13 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0144_000.yaml, hash: 'sha256:e016845754d086020fe88caed457d17ac732e928178495f556663565c04c6a96'}
-  - {seq: 1, filename: KR6r0144_001.yaml, hash: 'sha256:931680ca5687ddfb59ac430db9d5d8f28b2e3ecd428698d338fc1555c79a056c'}
-  - {seq: 2, filename: KR6r0144_002.yaml, hash: 'sha256:012a6463b65c8963645004ccb22ba8b12219469c2724b0ccfd3a876d03fea19f'}
-  - {seq: 3, filename: KR6r0144_003.yaml, hash: 'sha256:6933373409e53aa27c5046fc79c4b2bcba931ef9aa3826ec7f7ee852acbb0433'}
+  - {seq: 1, filename: KR6r0144_001.yaml, hash: 'sha256:47dc19e0c95111f1381aa8aacd85b8526d24edd03555f18ffdcb305121aa14c2'}
+  - {seq: 2, filename: KR6r0144_002.yaml, hash: 'sha256:a85adbf3e294109b2e3d030e6294484d14de6dede0dd14f2ff288edd720d3229'}
+  - {seq: 3, filename: KR6r0144_003.yaml, hash: 'sha256:256eabe9632afec3a5c4581898e6d8c6cfbdca68262c913b591f7084ddfc836e'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6r0144_001.markers.yaml, hash: 'sha256:d621ce2f66c7200af1c6b66804bad388c77e9d9e79b63bc32d40179ac2a94323'}
-  - {seq: 2, role: markers, filename: assets/KR6r0144_002.markers.yaml, hash: 'sha256:b46c5848b32cf5cf1843e3a42e4b02678b6eda77e8d6dd827624cf464d20b797'}
-  - {seq: 3, role: markers, filename: assets/KR6r0144_003.markers.yaml, hash: 'sha256:5a48d3fbec88993c26a75469700602470a8b42853aebb811fe17dc3659b64eac'}
+  - {seq: 0, role: markers, filename: assets/KR6r0144_000.markers.yaml, hash: 'sha256:22fbf669dee7d80a5b4cb84b92e307ed2f7f65a870436f915084a66a6cb2094b'}
+  - {seq: 1, role: markers, filename: assets/KR6r0144_001.markers.yaml, hash: 'sha256:a47bc2dfd4be62bd1ebf07707fb70c60d513302cfaf6eb7d95a8fd13f5c00cc3'}
+  - {seq: 2, role: markers, filename: assets/KR6r0144_002.markers.yaml, hash: 'sha256:c0e3114dbcd7adc74e604513e68c3b8dd41beb58ce8728d39c85588c23a38f6f'}
+  - {seq: 3, role: markers, filename: assets/KR6r0144_003.markers.yaml, hash: 'sha256:18d94dd5a209205523499712373c8783c5677f3bf1679272cf66f9974c4db043'}
 table_of_contents:
 - ref:
     seq: 1
@@ -205,7 +206,4 @@ table_of_contents:
   label: 權文學答書
   type: mulu
   level: 1
-hash: sha256:9d396bbbe3ed7fc9b1b1e3499419a35b82ec20ba541e718fb896dfdd3714b85d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:0f2f89fa8bea4ac26084f4c29bb54324ae7cc9f3db866c1410e8e232bbd35223
