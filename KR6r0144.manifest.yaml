@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6r0144/v1
 canonical_location: https://kanripo.org/bkk/KR6r0144/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 十門辯惑論
   identifiers:
@@ -37,14 +37,14 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6r0144_000.yaml, hash: 'sha256:e016845754d086020fe88caed457d17ac732e928178495f556663565c04c6a96'}
-  - {seq: 1, filename: KR6r0144_001.yaml, hash: 'sha256:47dc19e0c95111f1381aa8aacd85b8526d24edd03555f18ffdcb305121aa14c2'}
-  - {seq: 2, filename: KR6r0144_002.yaml, hash: 'sha256:a85adbf3e294109b2e3d030e6294484d14de6dede0dd14f2ff288edd720d3229'}
-  - {seq: 3, filename: KR6r0144_003.yaml, hash: 'sha256:256eabe9632afec3a5c4581898e6d8c6cfbdca68262c913b591f7084ddfc836e'}
+  - {seq: 1, filename: KR6r0144_001.yaml, hash: 'sha256:27c061234d76d629f8378f7de59d2a58a45285234b7acac1c3dc6a185f9a5708'}
+  - {seq: 2, filename: KR6r0144_002.yaml, hash: 'sha256:ddd81987647e041e14ad9a16d1a2e2d11d8b74aa41e627985431720f3c318fc2'}
+  - {seq: 3, filename: KR6r0144_003.yaml, hash: 'sha256:78c28c9d78d8fd2d786cc6be99735b6b38e03c9f4205631b4ef204ab96e9b929'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6r0144_000.markers.yaml, hash: 'sha256:22fbf669dee7d80a5b4cb84b92e307ed2f7f65a870436f915084a66a6cb2094b'}
-  - {seq: 1, role: markers, filename: assets/KR6r0144_001.markers.yaml, hash: 'sha256:a47bc2dfd4be62bd1ebf07707fb70c60d513302cfaf6eb7d95a8fd13f5c00cc3'}
-  - {seq: 2, role: markers, filename: assets/KR6r0144_002.markers.yaml, hash: 'sha256:c0e3114dbcd7adc74e604513e68c3b8dd41beb58ce8728d39c85588c23a38f6f'}
-  - {seq: 3, role: markers, filename: assets/KR6r0144_003.markers.yaml, hash: 'sha256:18d94dd5a209205523499712373c8783c5677f3bf1679272cf66f9974c4db043'}
+  - {seq: 1, role: markers, filename: assets/KR6r0144_001.markers.yaml, hash: 'sha256:a5f589db2c5e428352ecec559e4ee63f395e18507bc13044d2d8ad3cbfe2c63f'}
+  - {seq: 2, role: markers, filename: assets/KR6r0144_002.markers.yaml, hash: 'sha256:4f488dd3d1cd8a341cfdc7b29ac87f7a2a9f9f1c13c4b0af9bb8e8f807753c5a'}
+  - {seq: 3, role: markers, filename: assets/KR6r0144_003.markers.yaml, hash: 'sha256:7db936975927fb5dc81b68a72f715606d774c9b5ae1f4ff2c145c77109942d90'}
 table_of_contents:
 - ref:
     seq: 1
@@ -206,4 +206,7 @@ table_of_contents:
   label: 權文學答書
   type: mulu
   level: 1
-hash: sha256:0f2f89fa8bea4ac26084f4c29bb54324ae7cc9f3db866c1410e8e232bbd35223
+hash: sha256:ed0b5f5fe07f32fabd760b1c4ef0661e1f59f143ccc825f975f3f01d1f481b5a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
